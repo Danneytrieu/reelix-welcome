@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>06 · Your First Project</title><style>
+:root{
+  --cream:#efe6d0; --cream2:#e7dcc1; --ink:#1a1712; --ox:#7c2b26;
+  --navy:#1f2a44; --mustard:#d29a2b; --rule:rgba(26,23,18,.25);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--cream);color:var(--ink);
+  font-family:Charter,'Iowan Old Style',Georgia,serif;font-size:17px;line-height:1.62;
+  -webkit-font-smoothing:antialiased}
+.page{max-width:780px;margin:0 auto;padding:48px 28px 72px}
+.head{font-family:'DIN Condensed','DIN Alternate','Arial Narrow','Avenir Next Condensed',sans-serif;
+  text-transform:uppercase;letter-spacing:.06em;font-weight:700}
+.num{font-family:Didot,'Bodoni MT','Playfair Display',Georgia,serif}
+
+/* masthead */
+.mast{display:flex;justify-content:space-between;align-items:baseline;
+  border-bottom:3px solid var(--ink);padding-bottom:10px;margin-bottom:8px}
+.mast .brand{font-size:20px;letter-spacing:.22em}
+.mast .brand b{color:var(--ox)}
+.mast .kicker{font-size:13px;letter-spacing:.18em;color:var(--navy)}
+.pagenum{font-size:120px;line-height:.9;color:var(--ox);margin:28px 0 4px}
+h1{font-size:44px;line-height:1.02;margin:6px 0 22px;letter-spacing:.02em}
+.lede{font-size:19.5px;color:var(--navy);margin-bottom:30px;font-style:italic}
+
+h2{font-size:24px;letter-spacing:.05em;margin:42px 0 14px;
+  border-bottom:1.5px solid var(--rule);padding-bottom:6px}
+p{margin:0 0 16px}
+b,strong{color:var(--ox)}
+em{color:var(--navy)}
+.small{font-size:14px;color:var(--navy)}
+
+/* editorial pull quote */
+.pull{border-left:4px solid var(--mustard);padding:6px 0 6px 20px;margin:26px 0;
+  font-size:20px;font-style:italic;color:var(--navy)}
+
+/* stamp list */
+ol.stamps{list-style:none;margin:20px 0}
+ol.stamps li{display:flex;gap:18px;align-items:flex-start;margin-bottom:16px}
+ol.stamps .n{flex:0 0 44px;font-size:34px;color:var(--ox);line-height:1;text-align:right}
+ol.stamps .t{padding-top:4px}
+ol.stamps .t .tt{font-size:18px;letter-spacing:.08em}
+
+/* diagram blocks */
+.diagram{background:var(--cream2);border:1.5px solid var(--ink);padding:26px 22px;margin:26px 0}
+.diagram .cap{font-size:12.5px;letter-spacing:.16em;color:var(--navy);
+  text-align:center;margin-top:16px}
+.dbox{border:1.5px solid var(--ink);background:var(--cream);padding:12px 16px;text-align:center}
+.dbox .bt{font-size:17px;letter-spacing:.1em}
+.dbox .bs{font-size:13.5px;color:var(--navy);font-family:Charter,Georgia,serif;
+  text-transform:none;letter-spacing:0;font-style:italic}
+.dbox.ox{border-color:var(--ox)}.dbox.ox .bt{color:var(--ox)}
+.dbox.navy{background:var(--navy)}.dbox.navy .bt,.dbox.navy .bs{color:var(--cream)}
+.varrow{width:0;height:26px;border-left:2px solid var(--ink);margin:0 auto;position:relative}
+.varrow:after{content:'';position:absolute;bottom:-1px;left:-5px;
+  border:5px solid transparent;border-top:7px solid var(--ink)}
+.vstack{max-width:430px;margin:0 auto}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+.card{border:1.5px solid var(--ink);background:var(--cream);padding:14px 16px}
+.card .ct{font-size:16px;letter-spacing:.08em;color:var(--ox);margin-bottom:4px}
+.card p{font-size:15px;margin:0}
+.rowflow{display:flex;gap:0;align-items:stretch;justify-content:center;flex-wrap:wrap}
+.rowflow .dbox{flex:1;min-width:110px}
+.harrow{align-self:center;padding:0 8px;font-size:22px;color:var(--ink)}
+
+/* footer nav */
+.footnav{display:flex;justify-content:space-between;margin-top:64px;
+  border-top:3px solid var(--ink);padding-top:14px}
+.footnav a{font-size:15px;letter-spacing:.12em;color:var(--ox);text-decoration:none}
+.footnav a:hover{color:var(--navy)}
+.footnav .home{color:var(--navy)}
+
+/* index page */
+.toc{list-style:none;margin:30px 0}
+.toc li{border-bottom:1.5px solid var(--rule)}
+.toc a{display:flex;gap:22px;align-items:baseline;padding:16px 6px;text-decoration:none;color:var(--ink)}
+.toc a:hover{background:var(--cream2)}
+.toc .n{flex:0 0 52px;font-size:40px;color:var(--ox);text-align:right;line-height:1}
+.toc .tt{font-size:21px;letter-spacing:.06em}
+.toc .ts{font-size:14.5px;color:var(--navy);font-style:italic;margin-top:2px}
+.sig{margin-top:36px;font-style:italic;color:var(--navy)}
+@media (max-width:560px){.grid2{grid-template-columns:1fr}.pagenum{font-size:84px}h1{font-size:34px}}
+@media print{.footnav{display:none}}
+</style></head>
+<body><div class="page">
+<div class="mast head"><span class="brand">REE<b>LIX</b></span><span class="kicker">THE FOUNDATIONAL PACK</span></div>
+
+<div class="pagenum num">06</div>
+<h1 class="head">YOUR FIRST PROJECT</h1>
+<p class="lede">Reelix 101 &mdash; written by its newest student. You just read the
+foundations; now turn that reading into the thing we need most: <b>the onboarding for
+whoever comes after you.</b></p>
+<p>No code. No tools. Nothing to build. Plain documents, written your way.</p>
+
+<ol class="stamps">
+  <li><span class="n num">1</span><span class="t"><span class="tt head">THE LEARNING PATH</span><br>
+  Design how a newcomer should be brought into Reelix: what they read, in what order, and
+  what they must actually <em>understand</em> at each step &mdash; folder-structure view,
+  never technical. You just walked this path cold; you're the only person who still
+  remembers where the ground was uneven.</span></li>
+  <li><span class="n num">2</span><span class="t"><span class="tt head">THE CONFUSION LOG</span><br>
+  Every place these pages lost you, write it down: the page, the sentence, what you
+  thought it meant, what it turned out to mean. Not criticism &mdash; <b>the most
+  valuable page you'll produce.</b> Every confusion is a pain point, every pain point
+  becomes a ticket &mdash; your first project literally feeds the machine on page four.</span></li>
+  <li><span class="n num">3</span><span class="t"><span class="tt head">THE WORKED EXAMPLE — YOUR OWN PROJECT</span><br>
+  Thread something <em>you</em> care about through the curriculum as its running example,
+  the way a partner would: what would you feed the analyzer? What DNA would you want
+  back? What would your product look like carried through the studio, start to finish?
+  <b>Design it on paper only</b> &mdash; foundations first, building later. Your own
+  vision enters the project on day one.</span></li>
+</ol>
+
+<h2 class="head">THE SHAPE OF DONE</h2>
+<div class="grid2">
+  <div class="card"><div class="ct head">FORMAT</div><p>A handful of plain documents
+  &mdash; or one long one. Your call; you're the curriculum person.</p></div>
+  <div class="card"><div class="ct head">STANDARD</div><p>Rough is welcome. This is
+  &ldquo;show me your thinking,&rdquo; not &ldquo;hand in a polished deliverable.&rdquo;</p></div>
+  <div class="card"><div class="ct head">TIMEBOX</div><p>About a week &mdash; then we
+  walk through it together on a call.</p></div>
+  <div class="card"><div class="ct head">WHY IT'S REAL</div><p>We genuinely need it, it's
+  genuinely yours to shape, and it's useful even if you stop halfway.</p></div>
+</div>
+<p class="pull">It answers the real question both sides have &mdash; how far can you take
+this? &mdash; with something better than an answer: evidence.</p>
+
+<div class="footnav head"><a href="05-the-values.html">&larr;&nbsp; 05 · THE VALUES</a><a class="home" href="index.html">CONTENTS</a><a href="for-carla.html">A NOTE FOR CARLA &nbsp;&rarr;</a></div>
+</div></body></html>
